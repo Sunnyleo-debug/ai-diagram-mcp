@@ -1,0 +1,38 @@
+{
+  "name": "ai-diagram-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for AI-powered diagram generation using Kroki",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "ai-diagram-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "diagram",
+    "kroki",
+    "mermaid",
+    "plantuml",
+    "graphviz"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "axios": "^1.7.9",
+    "pako": "^2.1.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/pako": "^2.0.4",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
